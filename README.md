@@ -1,6 +1,6 @@
-# Yuvraj Tech Admin Panel
+# Coder Saurav Admin Panel
 
-A professional, mobile-first admin panel for Yuvraj Tech license management built with Next.js, TypeScript, and Firebase.
+A professional, mobile-first admin panel for Coder Saurav license management built with Next.js, TypeScript, and Firebase.
 
 ## ✨ Features
 
@@ -235,4 +235,4 @@ For support, please contact the development team or open an issue in the reposit
 
 ---
 
-Made with ❤️ for Yuvraj Tech
+Made with ❤️ for Coder Saurav

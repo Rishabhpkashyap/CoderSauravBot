@@ -1,7 +1,7 @@
 {
-  "name": "Yuvraj Tech Admin Panel",
-  "short_name": "YT Admin",
-  "description": "Professional license management system for Yuvraj Tech",
+  "name": "Coder Saurav Admin Panel",
+  "short_name": "CS BotAdmin",
+  "description": "Professional license management system for Coder Saurav",
   "theme_color": "#000000",
   "background_color": "#000000",
   "display": "standalone",

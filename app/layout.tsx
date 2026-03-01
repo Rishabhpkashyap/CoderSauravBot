@@ -4,8 +4,8 @@ import { Toaster } from 'react-hot-toast'
 import { AuthProvider } from '@/lib/auth-context'
 
 export const metadata: Metadata = {
-  title: 'Yuvraj Tech - Admin Panel',
-  description: 'Professional license management system for Yuvraj Tech',
+  title: 'Coder Saurav - Admin Panel',
+  description: 'Professional license management system for Coder Saurav',
   manifest: '/manifest.json',
   themeColor: '#000000',
   appleWebApp: {
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    siteName: 'Yuvraj Tech Admin Panel',
-    title: 'Yuvraj Tech - Admin Panel',
-    description: 'Professional license management system for Yuvraj Tech',
+    siteName: 'Coder Saurav Admin Panel',
+    title: 'Coder Saurav - Admin Panel',
+    description: 'Professional license management system for Coder Saurav',
   },
   twitter: {
     card: 'summary',
-    title: 'Yuvraj Tech - Admin Panel',
-    description: 'Professional license management system for Yuvraj Tech',
+    title: 'Coder Saurav - Admin Panel',
+    description: 'Professional license management system for Coder Saurav',
   },
 }
 
